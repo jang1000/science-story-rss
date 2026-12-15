@@ -23,5 +23,86 @@
       <itunes:duration>158</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>과학 이야기 10화: 휴대폰 지도는 왜 매일 10km씩 틀어지지 않을까</title>
+      <description>똑똑이와 지우가 GPS 위성 시계에 작용하는 특수상대성이론과 일반상대성이론, 하루 약 38마이크로초의 차이와 약 10킬로미터 오차 계산을 이야기합니다.</description>
+      <pubDate>Tue, 15 Dec 2026 08:57:53 +0000</pubDate>
+      <guid isPermaLink="false">91ea6daa-3939-4909-8b47-59574dec243d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-3b6c5666-18c3-407a-8b96-ff053863988a.mp3" length="2494820" type="audio/mpeg"/>
+      <itunes:duration>154</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 9화: 달은 매년 우리에게서 멀어진다</title>
+      <description>똑똑이와 지우가 달이 한 해에 약 3.8센티미터씩 멀어지는 이유와, 그 대가로 지구의 하루가 조금씩 길어지는 과정을 이야기합니다.</description>
+      <pubDate>Tue, 15 Dec 2026 03:44:41 +0000</pubDate>
+      <guid isPermaLink="false">f310514f-481d-43e8-891a-c7545263a597</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-dc4f6a5a-93f1-4fc6-ae4e-7ef03df2bb7d.mp3" length="2741732" type="audio/mpeg"/>
+      <itunes:duration>170</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>태양이 멈춰도 수소는 만들어질 수 있을까?</title>
+      <description>똑똑이와 지우가 수전해 장치가 멈출 때 생기는 역전류와, 500번 껐다 켜도 99.3% 성능을 유지한 포스텍 단원자 촉매 이야기를 나눕니다.</description>
+      <pubDate>Mon, 14 Dec 2026 21:54:36 +0000</pubDate>
+      <guid isPermaLink="false">a1346363-1d6f-4888-bf8e-359f1c22fe44</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-b6835c6f-672f-4ee2-ad0d-01cf6199b552.mp3" length="2863230" type="audio/mpeg"/>
+      <itunes:duration>177</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 7화: 꽃은 벌이 오는 소리를 들을까</title>
+      <description>똑똑이와 지우가 해변 달맞이꽃이 벌의 날갯소리와 비슷한 진동에 반응해 삼 분 안에 꿀의 당 농도를 높인 연구를 이야기해요. 듣는다는 표현이 어디까지 정확한지도 함께 짚어봅니다.</description>
+      <pubDate>Sun, 13 Dec 2026 11:03:05 +0000</pubDate>
+      <guid isPermaLink="false">67d1e99e-4428-44d2-9f1e-22ab89847cd7</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-3a16bcc4-1155-4f4c-8af3-5417e186256f.mp3" length="2717310" type="audio/mpeg"/>
+      <itunes:duration>168</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 6화: 세균은 혼자 결정하지 않는다</title>
+      <description>똑똑이와 지우가 세균이 신호 분자의 농도로 동료의 수를 가늠해 한꺼번에 행동을 바꾸는 쿼럼 센싱을 이야기해요. 빛나는 세균부터 바이오필름, 신호를 방해하는 치료 가능성까지 살펴봅니다.</description>
+      <pubDate>Sun, 13 Dec 2026 11:02:30 +0000</pubDate>
+      <guid isPermaLink="false">4c249685-c86b-4bbe-a338-e00042ae30fb</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-598fa2e8-5854-4e32-bcd9-86869a678dce.mp3" length="2904702" type="audio/mpeg"/>
+      <itunes:duration>180</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 5화: 뇌도 없이 미로를 푸는 생물</title>
+      <description>똑똑이와 지우가 뇌도 신경도 없는 점균류가 도쿄 철도망과 닮은 네트워크를 만든 실험을 이야기해요. 많이 쓰는 길은 굵어지고 안 쓰는 길은 사라지는 규칙, 그리고 지능이 뇌 밖에 있을 수 있는지를 살펴봅니다.</description>
+      <pubDate>Sun, 13 Dec 2026 11:01:53 +0000</pubDate>
+      <guid isPermaLink="false">7c87b6eb-3014-4082-b69a-fe1fa9fde330</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-7c35e712-5e1e-49fc-88ac-f613b57131dc.mp3" length="2619390" type="audio/mpeg"/>
+      <itunes:duration>162</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 4화: 칩의 생김새가 비밀번호가 될까</title>
+      <description>똑똑이와 지우가 포스텍 연구팀의 전자 DNA를 이야기해요. DNA의 네 글자를 유기반도체로 흉내 내 저장과 연산, 암호화를 하나로 묶은 원리와 AI 해킹 방어라는 표현의 한계를 살펴봅니다.</description>
+      <pubDate>Sun, 13 Dec 2026 08:09:17 +0000</pubDate>
+      <guid isPermaLink="false">e18fb4b3-9aae-4755-b5f7-6624dcfa1b23</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-32c2a465-4a14-4f0d-9a39-72fa7be48fc5.mp3" length="3047934" type="audio/mpeg"/>
+      <itunes:duration>189</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 3화: 전자와 빛은 어떻게 서로의 운명을 공유할까</title>
+      <description>똑똑이와 지우가 중첩과 양자얽힘, 양자정보를 이야기해요. 멀리 떨어진 입자들이 하나의 상태를 공유한다는 말의 뜻과 한계를 풀어봐요</description>
+      <pubDate>Sat, 12 Dec 2026 23:37:30 +0000</pubDate>
+      <guid isPermaLink="false">13da30b7-315b-47fd-8337-e4e8db27916b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-a17fba7b-af68-4008-8636-23253422bea1.mp3" length="2967294" type="audio/mpeg"/>
+      <itunes:duration>184</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>과학 이야기 파일럿: 시간을 되돌리는 해파리</title>
+      <description>똑똑이와 지우가 죽지 않는 해파리의 생활사 역전과 전분화, 그리고 불멸이라는 말의 한계를 이야기해요</description>
+      <pubDate>Sat, 12 Dec 2026 11:31:54 +0000</pubDate>
+      <guid isPermaLink="false">2bb57289-a725-4599-81d5-df1f83a84d61</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-9691cdb0-004f-4aea-8753-b82ad58f4e09.mp3" length="3024894" type="audio/mpeg"/>
+      <itunes:duration>187</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
