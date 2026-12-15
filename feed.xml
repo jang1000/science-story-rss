@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>과학 이야기</title>
+    <link>https://www.youtube.com/channel/UCo0svg1qfP1t1O4yiAC87MA</link>
+    <description>똑똑이와 지우가 매일 하나의 과학 이야기를 짧고 깊게 풀어드립니다.</description>
+    <language>ko</language>
+    <itunes:author>링크 AI트레이너</itunes:author>
+    <itunes:owner>
+      <itunes:name>링크 AI트레이너</itunes:name>
+      <itunes:email>jangilsun@naver.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://jang1000.github.io/science-story-rss/cover.jpg"/>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>과학 이야기 11화: 문어는 팔로 맛을 본다</title>
+      <description>똑똑이와 지우가 문어 팔 빨판의 만져서 맛보는 감각과, 보이지 않는 곳에서 먹잇감을 찾는 방법을 이야기합니다.</description>
+      <pubDate>Tue, 15 Dec 2026 12:02:40 +0000</pubDate>
+      <guid isPermaLink="false">1f48b403-f4c5-46f5-8674-dcceebd64782</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1276539188870773/b819ae63-f031-408c-af1c-74b0ffe4a57c/ep-48d40db6-4fe4-4e39-862b-7e24878a6f02.mp3" length="2556260" type="audio/mpeg"/>
+      <itunes:duration>158</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
